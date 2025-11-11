@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/demo?autoreconnect=true
+    username: root
+    password: ****
+    test-on-borrow: true
+    test-while-idle: true
+    time-between-eviction-runs-millis: 60000
+    min-evictable-idle-time-millis: 30000
+    validation-query: SELECT 1
+    max-active: 15
+    max-idle: 10
+    max-wait: 8000
+  flyway:
+    url: jdbc:mysql://localhost:3306/mysql
+    schemas: demo
+    user: root
+    password: ****
+    locations: db.migration
+  jpa:
+    hibernate:
+      dll-auto: create-update
+
+server:
+  use-forward-headers: true
+  forward-headers-strategy: framework

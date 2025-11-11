@@ -1,0 +1,11 @@
+{
+  "name": "Test Product",
+  "description": "Test Description",
+  "numberOfProducts": 20,
+  "characteristics": {
+    "type": "clothing_item",
+    "color": "Test Color",
+    "brand": "Test Brand",
+    "size": "Test Size"
+  }
+}
